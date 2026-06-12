@@ -1,0 +1,15 @@
+{
+  "name": "@victory/gate",
+  "version": "1.2.0",
+  "description": "Password gate transition engine for Webflow site-wide password pages",
+  "main": "dist/gate.min.js",
+  "scripts": {
+    "build": "terser src/gate.js --compress --mangle --format \"preamble='/*! gate.js v1.2.0 · Victory · password gate transition engine · config: window.__gateConfig (head snippet) */'\" -o dist/gate.min.js",
+    "check": "node --check src/gate.js && node --check dist/gate.min.js"
+  },
+  "devDependencies": {
+    "terser": "^5.31.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
